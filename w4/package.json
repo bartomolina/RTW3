@@ -6,7 +6,7 @@
     "start": "next start"
   },
   "dependencies": {
-    "alchemy-sdk": "^2.1.1",
+    "alchemy-sdk": "^3.6.5",
     "next": "latest",
     "react": "18.1.0",
     "react-dom": "18.1.0"
